@@ -58,9 +58,9 @@
       "url": "https://www.reservebank.to/",
       "frequency": "Monthly",
       "definition": "Confirmed live NRBT headline inflation; accepted historical TSD CPI index also deflates remittances.",
-      "reference_period": "2026-09",
+      "reference_period": "2026-10",
       "units": "CPI index and annual inflation in percent",
-      "coverage": "1996-01–2026-09",
+      "coverage": "1996-01–2026-10",
       "caveat": "Spliced historical CPI and documented official growth links; breaks and deflator comparability remain relevant."
     },
     {
@@ -102,9 +102,9 @@
       "url": "https://fred.stlouisfed.org/series/POILBREUSDM",
       "frequency": "Monthly",
       "definition": "Monthly Brent crude oil price, POILBREUSDM.",
-      "reference_period": "2026-09",
+      "reference_period": "2026-10",
       "units": "US dollars per barrel",
-      "coverage": "1992-01–2026-09",
+      "coverage": "1992-01–2026-10",
       "caveat": "Oil-price conditions are not a direct measure of household income."
     },
     {
