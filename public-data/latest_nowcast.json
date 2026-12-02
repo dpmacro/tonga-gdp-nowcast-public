@@ -43,7 +43,7 @@
     {
       "date": "2026-11-23T20:15:06.736017+00:00",
       "reference_period": "Aug 2026",
-      "indicator": "Real remittances · Domestic demand & finance",
+      "indicator": "Real remittances",
       "block": "household",
       "impact": -0.02293009859003533,
       "previous_nowcast": 0.9737105087139778,
@@ -53,7 +53,7 @@
     {
       "date": "2026-11-23T20:15:06.736017+00:00",
       "reference_period": "Oct 2026",
-      "indicator": "Rainfall · Weather & agriculture",
+      "indicator": "Rainfall revision",
       "block": "weather",
       "impact": -0.00766070094481211,
       "previous_nowcast": 0.9507804101239424,
@@ -62,8 +62,8 @@
     },
     {
       "date": "2026-12-02T17:55:07.310715+00:00",
-      "reference_period": "Sep–Oct 2026",
-      "indicator": "Headline inflation (Oct 2026, new observation) and Brent crude (Oct 2026, new observation; Sep 2026, revision) · Price & oil",
+      "reference_period": "Oct 2026",
+      "indicator": "Headline inflation and Brent",
       "block": "prices",
       "impact": -0.028136776065030095,
       "previous_nowcast": 0.9431197091791306,
