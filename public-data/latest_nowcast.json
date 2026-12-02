@@ -63,7 +63,7 @@
     {
       "date": "2026-12-02T17:55:07.310715+00:00",
       "reference_period": "Sep–Oct 2026",
-      "indicator": "Headline inflation and Brent crude · Price & oil",
+      "indicator": "Headline inflation (Oct 2026, new observation) and Brent crude (Oct 2026, new observation; Sep 2026, revision) · Price & oil",
       "block": "prices",
       "impact": -0.028136776065030095,
       "previous_nowcast": 0.9431197091791306,
